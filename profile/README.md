@@ -41,6 +41,10 @@
 
 [Об Адаманте](https://datadiver-ru.github.io/adamant.html) · [Скачать](https://github.com/datadiver-ru/adamant/releases) · [Исходный код](https://github.com/datadiver-ru/adamant) (открыт для просмотра)
 
+## Инструменты Киры
+
+🧰 [kira-toolbox](https://github.com/datadiver-ru/kira-toolbox): маленькие бесплатные инструменты приватности, по одному в неделю. Убрать GPS и модель телефона из фото, проверить свой компьютер, [поиграть в «Найди фишинг»](https://datadiver-ru.github.io/kira-toolbox/games/phish-hunt/). Открытый код, MIT.
+
 ## Принципы
 
 - **Zero-knowledge** - «Мы не можем прочитать ваши данные.»
@@ -93,6 +97,10 @@ A security check for your Windows PC and your own home or office network. Adaman
 - Everything that protects you is free. The full version adds Bluetooth, sign-in protection, drills, "While you were away" and Close what is not needed: one button closes all unneeded ports, shows what will stop working, undo in one click.
 
 [About Adamant](https://datadiver-ru.github.io/en/adamant.html) · [Download](https://github.com/datadiver-ru/adamant/releases) · [Source code](https://github.com/datadiver-ru/adamant) (available to read)
+
+## Kira's toolbox
+
+🧰 [kira-toolbox](https://github.com/datadiver-ru/kira-toolbox): small free privacy tools, one a week. Strip GPS and the phone model from photos, check your own computer, [play “Phish Hunt”](https://datadiver-ru.github.io/kira-toolbox/games/phish-hunt/#en). Open source, MIT.
 
 ## Principles
 
