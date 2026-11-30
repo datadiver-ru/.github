@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="КАМНИ - Кира в средневековом платье с капюшоном и серебряным обручем, со свечой и книгой; рядом рубин Одема и алмаз Адаманта / STONES - Kira in a medieval hooded gown with a silver circlet, by candlelight with a book; next to Odem's ruby and Adamant's diamond" width="100%">
+  <img src="assets/banner.png" alt="КАМНИ - Кира в средневековом платье с капюшоном и серебряным обручем, со свечой и книгой; рядом рубин Одема, алмаз Адаманта и опал Опала / STONES - Kira in a medieval hooded gown with a silver circlet, by candlelight with a book; next to Odem's ruby, Adamant's diamond and Opal's opal" width="100%">
 </p>
 
 <p align="center"><a href="#ru">Русский</a> · <a href="#en">English</a></p>
